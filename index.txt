@@ -1,1 +1,1 @@
-Practising Git staging.
+Developer A made a change
